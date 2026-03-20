@@ -21,36 +21,8 @@ const CONTENT = {
     ],
   },
 
-  credits: {
-    label: '01 — Getting started',
-    title: 'Google Cloud credits',
-    desc: 'Complete each step to get set up for the codelabs.',
-    steps: [
-      {
-        title: 'Redeem your Google Cloud credits',
-        sub: 'One-time use only — these are precisely allocated per participant.',
-        linkText: 'Redeem credits',
-        linkUrl: 'https://trygcp.dev/claim/deveco-gdg-12223e913c9',
-      },
-      {
-        title: 'Set up your project',
-        sub: 'Follow the step-by-step instructions to configure your Google Cloud project.',
-        linkText: 'View instructions',
-        linkUrl: 'https://goo.gle/how-to-redeem-credits',
-      },
-      {
-        title: 'Ready to build!',
-        sub: 'Confirm you\'re all set and head to the next steps below.',
-      },
-    ],
-    badge: {
-      text: "You're all set!",
-      sub: 'Credits redeemed, project ready.',
-    },
-  },
-
   gcloudSetup: {
-    label: '02 — Google Cloud CLI Setup',
+    label: '01 — Google Cloud CLI Setup',
     title: 'Set up the Google Cloud CLI',
     desc: 'Install and configure the Google Cloud CLI so you can interact with Google Cloud services from your terminal.',
     steps: [
@@ -86,7 +58,7 @@ const CONTENT = {
   },
 
   antigravity: {
-    label: '03 — Google Antigravity',
+    label: '02 — Google Antigravity',
     title: 'Google Antigravity',
     desc: 'Set up Google Antigravity — the next-generation agentic AI coding assistant powered by Gemini.',
     steps: [
@@ -109,32 +81,8 @@ const CONTENT = {
     },
   },
 
-  workshops: {
-    label: '04 — Codelabs',
-    title: 'Hands-on workshops',
-    desc: 'Follow along during the sessions or explore at your own pace.',
-    groups: [
-      {
-        num: 'Workshop 1',
-        title: 'New era for agentic coding using Gemini 3 Pro and Antigravity',
-        items: [
-          { num: '1', name: 'Basics', url: 'https://codelabs.developers.google.com/building-with-google-antigravity?hl=en#0' },
-          { num: '2', name: 'Getting started', url: 'https://codelabs.developers.google.com/getting-started-google-antigravity?hl=en#9' },
-          { num: '3', name: 'Advanced', url: 'https://codelabs.developers.google.com/getting-started-with-antigravity-skills?hl=en#4', tag: 'explore ahead' },
-        ],
-      },
-      {
-        num: 'Workshop 2',
-        title: 'Create an AI agent with Antigravity',
-        items: [
-          { num: '1', name: 'Start codelab', url: 'https://codelabs.developers.google.com/sdd-adk-antigravity' },
-        ],
-      },
-    ],
-  },
-
   community: {
-    label: '05 — Community',
+    label: '03 — Community',
     title: 'GDG Manila',
     desc: 'Stay connected with the community.',
     links: [

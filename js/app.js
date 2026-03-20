@@ -13,10 +13,8 @@ window.checklists = {}
 
 document.addEventListener('DOMContentLoaded', () => {
   renderHero()
-  renderCredits()
   renderGcloudSetup()
   renderAntigravity()
-  renderWorkshops()
   renderCommunity()
   renderFooter()
 })
@@ -168,21 +166,6 @@ function setVisible(id, visible) {
 
 // ── Checklist section renderers ───────────────────────────────────────────────
 
-function renderCredits() {
-  createChecklist(
-    'credits',
-    CONTENT.credits,
-    {
-      label: 'creditsLabel', title: 'creditsTitle', desc: 'creditsDesc',
-      steps: 'checkSteps', fill: 'checkFill', pct: 'checkPct',
-      badge: 'checkBadge', badgeText: 'badgeText', badgeSub: 'badgeSub',
-      badgeExpand: 'badgeExpand', progress: 'creditsProgress',
-    },
-    'bwai-2026-checklist-state',  // preserve original key for backward compat
-    (allDone) => setVisible('post01Content', allDone)
-  ).render()
-}
-
 function renderGcloudSetup() {
   createChecklist(
     'gcloud',
@@ -194,7 +177,7 @@ function renderGcloudSetup() {
       badgeExpand: 'gcloudBadgeExpand', progress: 'gcloudProgress',
     },
     'bwai-2026-gcloud-state',
-    (allDone) => setVisible('post02Content', allDone)
+    (allDone) => setVisible('post01Content', allDone)
   ).render()
 }
 
@@ -209,36 +192,11 @@ function renderAntigravity() {
       badgeExpand: 'agBadgeExpand', progress: 'agProgress',
     },
     'bwai-2026-antigravity-state',
-    (allDone) => setVisible('post03Content', allDone)
+    (allDone) => setVisible('post02Content', allDone)
   ).render()
 }
 
 // ── Workshops & Community ─────────────────────────────────────────────────────
-
-function renderWorkshops() {
-  const w = CONTENT.workshops
-  document.getElementById('workshopsLabel').textContent = w.label
-  document.getElementById('workshopsTitle').textContent = w.title
-  document.getElementById('workshopsDesc').textContent = w.desc
-
-  const container = document.getElementById('workshopsList')
-  container.innerHTML = w.groups.map(group => `
-    <div class="codelab-group">
-      <div class="codelab-header">
-        <span class="workshop-num">${group.num}</span>
-        ${group.title}
-      </div>
-      ${group.items.map(item => `
-        <a class="codelab-item" href="${item.url}" target="_blank" rel="noopener">
-          <div class="codelab-num">${item.num === 'star' ? ICONS.star : item.num}</div>
-          <div class="codelab-name">${item.name}</div>
-          ${item.tag ? `<span class="codelab-tag codelab-tag-yellow">${item.tag}</span>` : ''}
-          <span class="codelab-arrow">&rarr;</span>
-        </a>
-      `).join('')}
-    </div>
-  `).join('')
-}
 
 function renderCommunity() {
   const c = CONTENT.community
